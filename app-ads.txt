@@ -1,1 +1,6 @@
 google.com, pub-8452397987457800, DIRECT, f08c47fec0942fa0
+applovin.com, 8249685147d919a4c014d4eda8b20dd4, DIRECT
+pangleglobal.com, 17500, DIRECT
+mintegral.com, 33107, DIRECT, 0aeed750c80d6423
+fyber.com, 220753, DIRECT
+inmobi.com, e0bbe91bacad485294bed04e1e9da140, DIRECT, 83e75a7ae333ca9d
