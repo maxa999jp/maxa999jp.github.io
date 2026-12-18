@@ -1,6 +1,7 @@
 {
   "ios": {
     "minimumVersion": "1.0.0",
-    "message": "新しいバージョンが公開されています。ストアからアップデートしてください。"
+    "message": "新しいバージョンが公開されています。ストアからアップデートしてください。",
+    "storeUrl": "https://apps.apple.com/app/id6848963325"
   }
 }
